@@ -44,19 +44,25 @@ CIRCUIT DIAGRAM:
 
 
 a.   KVL:
- 
+ <img width="1346" height="883" alt="image" src="https://github.com/user-attachments/assets/75614408-75fb-4e5b-abbe-8fb64b3d789c" />
+
 
 
 b.  KCL:
- 
+ <img width="1600" height="1559" alt="image" src="https://github.com/user-attachments/assets/2b993d72-4728-4fc1-a2df-66d7846a14f5" />
+
 
 Calculation:
 
 a.   KVL:
- 
+ <img width="1143" height="1600" alt="image" src="https://github.com/user-attachments/assets/d3f1845e-f969-4e00-bbf7-eb1e91b74dfc" />
+<img width="1337" height="1600" alt="image" src="https://github.com/user-attachments/assets/e3a77d11-76f2-4297-a47a-e69776933d11" />
+
 
 
 b.  KCL:
+<img width="1337" height="1600" alt="image" src="https://github.com/user-attachments/assets/e95e8612-b7ca-47c6-a3a0-cbfb5c831671" />
+<img width="1479" height="1600" alt="image" src="https://github.com/user-attachments/assets/51dbad78-ce63-4090-a856-6c6a42c4007d" />
 
 
 
@@ -64,10 +70,12 @@ b.  KCL:
 Tabulation:
 
 a.   KVL:
- 
+ <img width="1346" height="620" alt="image" src="https://github.com/user-attachments/assets/39f64581-4aee-43fe-bc01-5f39f62862a8" />
+
 
 
 b.  KCL:
+<img width="1600" height="727" alt="image" src="https://github.com/user-attachments/assets/e4b34cba-ae85-4b86-80d4-fb86d898e3ba" />
 
 
 
